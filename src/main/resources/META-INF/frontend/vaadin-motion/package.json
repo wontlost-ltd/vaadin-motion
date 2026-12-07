@@ -11,7 +11,7 @@
     "typecheck": "tsc --noEmit"
   },
   "dependencies": {
-    "animejs": "^4.5.0",
+    "animejs": "^5.0.0",
     "lit": "^3.3.3"
   },
   "devDependencies": {
